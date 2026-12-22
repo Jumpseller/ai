@@ -69,7 +69,7 @@ Inside a template's `.liquid` file, `{{ index_for_top_components }}` / `{{ index
 Theme files are edited locally and synced to a store with the **Jumpseller CLI** — the official command-line tool for local theme development. It is a separate project: [`Jumpseller/jumpseller-cli`](https://github.com/Jumpseller/jumpseller-cli).
 
 ```bash
-npm i -g @jumpseller/cli   # install globally
+npm i -g github:Jumpseller/jumpseller-cli   # install globally (requires git)
 
 jumpseller access          # set up store credentials
 jumpseller theme --help    # local theme development commands

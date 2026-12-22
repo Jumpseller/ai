@@ -5,6 +5,7 @@
 ### Changed
 - Codex signs in with OAuth (`codex mcp login jumpseller`); API token headers stay documented for CI.
 - `jumpseller-mcp` skill lists all 27 tools: adds `search_support_docs`, `list_admin_routes` and `recommend_admin_route`.
+- Jumpseller CLI install command points to the GitHub repo; the package is not published on npm.
 
 ### Added
 - Plugin icon and privacy policy URL for the Claude plugin directory.
