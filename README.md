@@ -10,7 +10,7 @@ AI context for building Jumpseller themes and integrations. Install once and you
 - **`jumpseller-cli` skill** — CLI reference: credential management, store resolution, and local theme development (export, import, watch, apply).
 - **Pre-configured `.mcp.json`** — connects to `https://mcp.jumpseller.com`; you sign in with your Jumpseller account (OAuth), no keys to copy.
 
-The REST API and CLI use one Login key + Auth Token pair per store, from **Admin Panel → Account Settings → API Tokens**. The MCP server accepts the same pair as headers for scripts and CI, but in Claude you just sign in. The separate [Jumpseller CLI](https://github.com/Jumpseller/jumpseller-cli) (`npm i -g @jumpseller/cli`) is the official tool for syncing themes between your machine and a store.
+The REST API and CLI use one Login key + Auth Token pair per store, from **Admin Panel → Account Settings → API Tokens**. The MCP server accepts the same pair as headers for scripts and CI, but in Claude you just sign in. The separate [Jumpseller CLI](https://github.com/Jumpseller/jumpseller-cli) (`npm i -g github:Jumpseller/jumpseller-cli`) is the official tool for syncing themes between your machine and a store.
 
 ## Installation
 

@@ -11,7 +11,7 @@ Source project: [`Jumpseller/jumpseller-cli`](https://github.com/Jumpseller/jump
 ## Installation
 
 ```bash
-npm i -g @jumpseller/cli      # install globally (requires Node >= 18)
+npm i -g github:Jumpseller/jumpseller-cli   # install globally (requires git and Node >= 18)
 
 jumpseller --version          # -v also works
 jumpseller --help
@@ -146,7 +146,7 @@ Stop the watcher with `Ctrl-C` (SIGINT) — it flushes pending writes before exi
 ### Set up the CLI on a new machine
 
 ```bash
-npm i -g @jumpseller/cli
+npm i -g github:Jumpseller/jumpseller-cli
 jumpseller access                 # prompts for store + Login key + Auth Token, sets global default
 jumpseller access current         # confirm
 ```
